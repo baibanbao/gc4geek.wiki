@@ -19,7 +19,9 @@ Once you are happy with the results:
 `rm -rf` public to completely remove the public directory
 6. `hugo`一下，生成`public`文件夹。
 
-以上都没问题，但是接下来的巧办法，反而害人，所以还是用我的笨办法才能成功。
+以上都没问题，但是接下来的巧办法，反而害人。
+
+## 最终，还是用我的笨办法才能成功。
 
 1. `git clone <USERNAME>.github.io` 到本地。
 2. 把`<YOUR-PROJECT>/public`文件夹里的全部文件，拷贝到`<USERNAME>.github.io`根目录下。
