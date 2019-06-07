@@ -7,6 +7,7 @@ Welcome to the gc4geek wiki!
 - [[域名]]
 - [[建站工具]]
 - [[博客系统]]
+- [[wiki入门]]
 - [[Github入门]]
 - [[zoom入门]]
 - [[Python入门]]
