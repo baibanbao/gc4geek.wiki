@@ -30,6 +30,6 @@ http://localhost:1313/
 
 正确方法
 
-[[GitHub Page上部署Hugo]]
+[[Github上部署Hugo]]
 
 [[Hugo的栏目和tags设置]]
